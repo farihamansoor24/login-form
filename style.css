@@ -1,0 +1,98 @@
+/* Styling for Registration Form */
+/* Background Image Implementation */
+body {
+  padding: 0;
+  margin: 0;
+  background-image: url("./bg_image.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: sans-serif;
+}
+h1 {
+  color: white;
+  text-align: center;
+  text-decoration: underline;
+}
+/* Styling for Registration  Form Div */
+#reg_form {
+  margin: 50px auto;
+  padding: 20px;
+  width: 400px;
+  height: 500px;
+  background-color: rgba(128, 128, 128, 0.5);
+  border-radius: 10px;
+}
+#heading {
+  text-align: center;
+  color: white;
+}
+/* Style for Input Element */
+.input {
+  display: block;
+  width: 300px;
+  height: 30px;
+  margin: auto;
+  margin-top: 10px;
+  border-color: transparent;
+  border-radius: 20px;
+}
+.input::placeholder {
+  padding: 10px;
+}
+#span_txt {
+  margin-left: 55px;
+  color: white;
+  font-size: 14px;
+}
+#login_link {
+  color: black;
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: bold;
+  font-size: 12px;
+}
+/* Styling for buttons */
+#button {
+  background-color: teal;
+  color: white;
+}
+#apple_button {
+  background-color: black;
+  font-size: 10px;
+  display: block;
+  width: 300px;
+  height: 40px;
+  margin: auto;
+  margin-top: 10px;
+  border-color: transparent;
+  border-radius: 20px;
+}
+#apple_btn_img {
+  margin-left: 10px;
+}
+#apple_btn_txt {
+  font-size: 10px;
+  color: white;
+  vertical-align: 5px;
+  margin-left: 2px;
+}
+#google_button {
+  display: block;
+  width: 300px;
+  height: 40px;
+  margin: auto;
+  margin-top: 10px;
+  border-color: transparent;
+  border-radius: 20px;
+  text-align: center;
+}
+#google_btn_img {
+  margin-left: 10px;
+}
+#google_btn_txt {
+  color: black;
+  font-size: 10px;
+  vertical-align: 5px;
+  margin-left: 2px;
+}
+/* End Styling */
